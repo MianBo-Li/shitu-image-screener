@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title desc">
+  <title id="title">绵绵有方 · 李绵博个人标志</title>
+  <desc id="desc">M 形发型与顺时针横放的 B 形眼镜组成的抽象人物标志。</desc>
+  
+  <g transform="">
+    <path d="M 72 230 L 148 142 Q 156 132 165 142 L 248 232 Q 256 242 265 232 L 347 142 Q 356 132 365 142 L 440 230" fill="none" stroke="#245846" stroke-width="40" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 72 280 Q 72 270 82 270 L 430 270 Q 440 270 440 280 C 440 352 404 392 354 392 C 310 392 278 370 256 326 C 234 370 202 392 158 392 C 108 392 72 352 72 280 Z M 100 294 L 234 294 C 214 337 190 365 158 365 C 124 365 104 339 100 294 Z M 278 294 L 412 294 C 408 339 388 365 354 365 C 322 365 298 337 278 294 Z" fill="#245846" fill-rule="evenodd"/>
+  </g>
+</svg>
