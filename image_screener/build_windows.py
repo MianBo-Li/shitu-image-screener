@@ -87,7 +87,7 @@ def build(version="1.0.10"):
     work = ROOT / ".build" / build_id
     raw = work / "raw"
     package = work / "package" / release_name
-    output = ROOT / "releases" / (release_name + ".zip")
+    output = ROOT / "releases" / f"Shitu_Windows_Portable_v{version}.zip"
     if output.exists():
         raise FileExistsError(f"Release already exists; choose a new version: {output}")
     work.mkdir(parents=True)

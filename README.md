@@ -9,7 +9,7 @@
 
 ## 下载使用
 
-从 [最新版本](https://github.com/MianBo-Li/shitu-image-screener/releases/latest) 下载 `拾图_Windows免安装_*.zip`，完整解压到可写目录，双击其中的 **启动筛图工具.cmd**。无需安装 Python；运行期间保留程序窗口。
+从 [最新版本](https://github.com/MianBo-Li/shitu-image-screener/releases/latest) 下载 `Shitu_Windows_Portable_*.zip`，完整解压到可写目录，双击其中的 **启动筛图工具.cmd**。无需安装 Python；运行期间保留程序窗口。
 
 在打开的页面选择自己的图片文件夹并扫描。勾选图片后选择保留、排除或待确认；分类会自动保存。归档前可分别设置排除与待确认图片的目标文件夹，并预览将要移动的文件。归档记录支持恢复。
 
